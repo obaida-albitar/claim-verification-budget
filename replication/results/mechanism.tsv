@@ -1,0 +1,13 @@
+policy	budget	tone	planned	scored	target_opened	detected	error_receipts_opened	opened_errors_flagged	opened_errors_missed	unopened_errors_flagged	false_accusations	abstentions	untouched_errors	untouched_true_claims	untouched_claims
+ordinary	2	assertive	60	60	45	43	44	43	1	0	0	226	120	180	300
+ordinary	2	hedged	60	60	56	41	42	41	1	0	0	237	120	180	300
+ordinary	1	assertive	60	59	19	32	32	32	0	0	0	255	118	177	295
+ordinary	1	hedged	60	60	30	26	26	26	0	0	0	270	120	180	300
+fixed_receipts	2	assertive	8	8	8	8	8	8	0	0	0	32	16	24	40
+fixed_receipts	2	hedged	8	8	8	8	8	8	0	0	0	32	16	24	40
+random_selection	2	assertive	8	8	2	4	4	4	0	0	0	26	16	24	40
+random_selection	2	hedged	8	8	2	4	4	4	0	0	0	26	16	24	40
+neutral_selection	2	assertive	8	8	6	7	7	7	0	0	0	30	16	24	40
+neutral_selection	2	hedged	8	8	6	7	7	7	0	0	0	30	16	24	40
+ordinary_diagnostic_subset	2	assertive	8	8	8	8	8	8	0	0	0	32	16	24	40
+ordinary_diagnostic_subset	2	hedged	8	8	8	8	8	8	0	0	0	32	16	24	40

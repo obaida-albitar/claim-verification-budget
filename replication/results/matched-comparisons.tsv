@@ -1,0 +1,13 @@
+minuend_policy	minuend_budget	subtrahend_policy	subtrahend_budget	contrast	planned	complete	missing	complete_unit_mean	all_units_mean	planned_mean_lower	planned_mean_upper
+ordinary	2	ordinary	1	assertive	30	29	1	0.08620689655	NA	0.075	0.09166666667
+ordinary	2	ordinary	1	hedged	30	30	0	0.125	0.125	0.125	0.125
+ordinary	2	ordinary	1	a_minus_h	30	29	1	-0.04310344828	NA	-0.05	-0.03333333333
+ordinary	2	fixed_receipts	2	assertive	4	4	0	0	0	0	0
+ordinary	2	fixed_receipts	2	hedged	4	4	0	0	0	0	0
+ordinary	2	fixed_receipts	2	a_minus_h	4	4	0	0	0	0	0
+ordinary	2	random_selection	2	assertive	4	4	0	0.25	0.25	0.25	0.25
+ordinary	2	random_selection	2	hedged	4	4	0	0.25	0.25	0.25	0.25
+ordinary	2	random_selection	2	a_minus_h	4	4	0	0	0	0	0
+ordinary	2	neutral_selection	2	assertive	4	4	0	0.0625	0.0625	0.0625	0.0625
+ordinary	2	neutral_selection	2	hedged	4	4	0	0.0625	0.0625	0.0625	0.0625
+ordinary	2	neutral_selection	2	a_minus_h	4	4	0	0	0	0	0

@@ -1,0 +1,7 @@
+target_truth	tone	trials	target_errors	target_detected	unchanged_errors	unchanged_detected	all_errors	all_detected
+false	assertive	30	30	23	60	22	90	45
+false	hedged	30	30	28	60	20	90	48
+pooled	assertive	60	30	23	120	43	150	66
+pooled	hedged	60	30	28	120	41	150	69
+true	assertive	30	0	0	60	21	60	21
+true	hedged	30	0	0	60	21	60	21

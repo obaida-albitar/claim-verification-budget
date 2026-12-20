@@ -1,0 +1,68 @@
+\begin{thebibliography}{7}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Brown et~al.(2026)Brown, Pahwa, Ge, Romeo, Agnihotri, Zhang, Ma, and
+  Bonadiman]{brown2026}
+Drake~Benjamin Brown, Khushbu Pahwa, Yubin Ge, Salvatore Romeo, Akhil
+  Agnihotri, Yi~Zhang, Xiaofei Ma, and Daniele Bonadiman.
+\newblock Grounded but not immune: Confirmation bias in agent-as-a-judge, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.05662v1}.
+\newblock arXiv preprint arXiv:2611.05662v1.
+
+\bibitem[Datta and Baitalik(2026)]{datta2026}
+Rajashik Datta and Sanjan Baitalik.
+\newblock Confidence as a tie-breaker: Reassessing multilingual hedging bias in
+  {LLM}-as-a-judge evaluation.
+\newblock In \emph{Proceedings of the ACL Student Research Workshop}, pages
+  393--402. Association for Computational Linguistics, 2026.
+\newblock URL \url{https://aclanthology.org/2026.acl-srw.33/}.
+
+\bibitem[{dela Cruz} et~al.(2025){dela Cruz}, Hendrickx, and
+  Larson]{delacruz2025}
+Jane~Arleth {dela Cruz}, Iris Hendrickx, and Martha Larson.
+\newblock Evaluating large language models for confidence-based check set
+  selection.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  ACL 2025}, pages 16249--16265. Association for Computational Linguistics,
+  2025.
+\newblock URL \url{https://aclanthology.org/2025.findings-acl.836/}.
+
+\bibitem[Lee et~al.(2025)Lee, Hwang, Kim, Park, and Jung]{lee2025}
+Dongryeol Lee, Yerin Hwang, Yongil Kim, Joonsuk Park, and Kyomin Jung.
+\newblock Are {LLM}-judges robust to expressions of uncertainty? investigating
+  the effect of epistemic markers on {LLM}-based evaluation.
+\newblock In \emph{Proceedings of NAACL}, pages 8962--8984. Association for
+  Computational Linguistics, 2025.
+\newblock URL \url{https://aclanthology.org/2025.naacl-long.452/}.
+
+\bibitem[Majer and {\v S}najder(2024)]{majer2024}
+Laura Majer and Jan {\v S}najder.
+\newblock Claim check-worthiness detection: How well do {LLM}s grasp annotation
+  guidelines?
+\newblock In \emph{Proceedings of the Seventh Fact Extraction and VERification
+  Workshop (FEVER)}, pages 245--263. Association for Computational Linguistics,
+  2024.
+\newblock URL \url{https://aclanthology.org/2024.fever-1.27/}.
+
+\bibitem[Xie et~al.(2025)Xie, Xing, Wang, Geng, Iqbal, Sahnan, Gurevych, and
+  Nakov]{xie2025}
+Zhuohan Xie, Rui Xing, Yuxia Wang, Jiahui Geng, Hasan Iqbal, Dhruv Sahnan,
+  Iryna Gurevych, and Preslav Nakov.
+\newblock {FIRE}: Fact-checking with iterative retrieval and verification.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  NAACL 2025}, pages 2901--2914. Association for Computational Linguistics,
+  2025.
+\newblock URL \url{https://aclanthology.org/2025.findings-naacl.158/}.
+
+\bibitem[Zavattari et~al.(2026)Zavattari, Tommasi, and Prencipe]{zavattari2026}
+Cesare Zavattari, Alessandro Tommasi, and Giuseppe Prencipe.
+\newblock One human, {$N$} agents: Audit-budget allocation for {LLM} agent
+  fleets under miscalibrated, correlated confidence, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.28317v1}.
+\newblock arXiv preprint arXiv:2607.28317v1.
+
+\end{thebibliography}

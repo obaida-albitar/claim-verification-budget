@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Does One Claim's Tone Change Which Other Errors an AI Reviewer Catches?"
+message: "If you use this paper, data, or replication code, please cite it using the metadata below."
+type: article
+authors:
+  - family-names: Albitar
+    given-names: Obaida
+    affiliation: "Independent Researcher"
+    email: "mr.obaida.albitar@gmail.com"
+doi: "10.5281/zenodo.25452639"
+date-released: "2026-12-20"
+repository-code: "https://github.com/obaida-albitar/claim-verification-budget"
+url: "https://doi.org/10.5281/zenodo.25452639"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - language-model evaluation
+  - evidence selection
+  - hedging
+  - fact verification
+abstract: >-
+  A reviewer who checks one claim can lose the opportunity to check another.
+  We tested whether changing the confidence expressed in one claim altered
+  detection of errors elsewhere in a six-claim report. In 30 held-out synthetic
+  report families, GPT-6.2 Sol with Medium reasoning chose two receipts before
+  seeing either. It opened the receipt for the claim whose wording changed in
+  45 of 60 assertive reports and 56 of 60 hedged reports. In the 11 pairs where
+  only the hedged target received a check, the assertive review used the other
+  check on eight true claims and three errors. Across all pairs it detected 43
+  of 120 errors in the unchanged claims under assertive wording and 41 of 120
+  under hedged wording. The paired difference was +1.7 percentage points (95%
+  family bootstrap interval -2.5 to +6.7). Three families favored assertive
+  wording, two favored hedged wording, and 25 tied. The allocation records show
+  where scrutiny moved. The direction of the average change in detection
+  elsewhere remains uncertain.

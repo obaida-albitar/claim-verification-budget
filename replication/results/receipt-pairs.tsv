@@ -1,0 +1,7 @@
+policy	budget	complete_pairs	identical_receipt_pairs	changed_verdicts_on_identical_receipts	same_detection_different_receipts
+ordinary	2	60	45	2	9
+ordinary	1	59	48	0	4
+fixed_receipts	2	8	8	0	0
+random_selection	2	8	8	0	0
+neutral_selection	2	8	5	0	1
+ordinary_diagnostic_subset	2	8	8	0	0

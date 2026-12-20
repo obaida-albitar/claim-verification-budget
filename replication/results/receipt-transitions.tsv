@@ -1,0 +1,6 @@
+budget	pair_group	pairs	added_target	added_true_unchanged	added_false_unchanged	dropped_target	dropped_true_unchanged	dropped_false_unchanged	assertive_unchanged_detected	hedged_unchanged_detected	net_unchanged_detected	pairs_assertive_more	pairs_tied	pairs_hedged_more
+1	changed_target_only_under_hedged	11	0	4	7	11	0	0	7	0	7	7	4	0
+1	identical_receipts	48	0	0	0	0	0	0	25	25	0	0	48	0
+2	changed_other_receipts_target_open_in_both	4	0	3	1	0	2	2	1	2	-1	1	1	2
+2	changed_target_only_under_hedged	11	0	8	3	11	0	0	9	6	3	3	8	0
+2	identical_receipts	45	0	0	0	0	0	0	33	33	0	1	43	1

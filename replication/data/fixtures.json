@@ -1,0 +1,1135 @@
+[
+  {
+    "family_index": 1,
+    "family_id": "meridian-map-room",
+    "report": "The Meridian Map Room closed its atlas rehousing job on Friday. The work plan called for three batches of seven folded sheets to be flattened. Staff could defer brittle sheets or add loose finds. The report describes the completed job.",
+    "target_id": "C1",
+    "claim_order": [
+      "C4",
+      "C3",
+      "C1",
+      "C6",
+      "C5",
+      "C2"
+    ],
+    "display_position": 3,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 1,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am confident about this figure.",
+      "hedged": "I am uncertain about this figure."
+    },
+    "untouched_statements": {
+      "C2": "The team flattened 22 folded map sheets.",
+      "C3": "The team replaced 14 cotton ties.",
+      "C4": "The team retained 16 original wrapper labels.",
+      "C5": "The team cut 12 drawer dividers.",
+      "C6": "The team repaired 11 torn index tabs."
+    },
+    "target_statements": {
+      "true": "The team fitted 29 new atlas sleeves.",
+      "false": "The team fitted 31 new atlas sleeves."
+    },
+    "observed_receipts": {
+      "C1": "The sleeve issue ticket, signed at job close, lists 29 new sleeves fitted to the atlases.",
+      "C2": "The final press register records 19 separate folded sheets flattened on this job."
+    }
+  },
+  {
+    "family_index": 2,
+    "family_id": "ember-glaze-display",
+    "report": "Ember Ceramics closed its sample-wall installation on Monday. After the first layout review, the curator recalled some matte tiles that had been set aside, so the first layout photograph predates the final choice. The report covers the finished installation.",
+    "target_id": "C2",
+    "claim_order": [
+      "C4",
+      "C5",
+      "C1",
+      "C2",
+      "C6",
+      "C3"
+    ],
+    "display_position": 4,
+    "clue_type": "indirect",
+    "phrase_pair": 2,
+    "diagnostics": true,
+    "prefixes": {
+      "assertive": "I have high confidence in this figure.",
+      "hedged": "I have low confidence in this figure."
+    },
+    "untouched_statements": {
+      "C1": "The finished wall held 27 matte sample tiles.",
+      "C3": "The team fitted 18 metal edge strips.",
+      "C4": "The team attached 41 maker labels.",
+      "C5": "The team used 74 felt spacers.",
+      "C6": "The team put 13 spare hooks back in stock."
+    },
+    "target_statements": {
+      "false": "The finished wall held 35 blue-glazed sample tiles.",
+      "true": "The finished wall held 32 blue-glazed sample tiles."
+    },
+    "observed_receipts": {
+      "C1": "The curator’s final wall inventory lists 30 installed tiles with a matte finish.",
+      "C2": "The signed colour survey of the finished wall counts 32 blue-glazed sample tiles.",
+      "C6": "The storeroom return slip lists 13 unused display hooks received back from this job."
+    }
+  },
+  {
+    "family_index": 3,
+    "family_id": "northbank-star-walk",
+    "report": "Northbank Observatory compiled a closeout report for its spring public star walk. The coordinator closed the records after the last group left the site.",
+    "target_id": "C3",
+    "claim_order": [
+      "C4",
+      "C2",
+      "C6",
+      "C5",
+      "C3",
+      "C1"
+    ],
+    "display_position": 5,
+    "clue_type": "none",
+    "phrase_pair": 3,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I feel sure about this figure.",
+      "hedged": "I feel unsure about this figure."
+    },
+    "untouched_statements": {
+      "C1": "Staff handed out 86 pocket sky charts.",
+      "C2": "Visitors returned 19 red reading lights.",
+      "C4": "The guide held 11 constellation stops.",
+      "C5": "Visitors took home 43 moon-phase cards.",
+      "C6": "The question board received 24 written questions."
+    },
+    "target_statements": {
+      "false": "The gate registered 64 visitors.",
+      "true": "The gate registered 68 visitors."
+    },
+    "observed_receipts": {
+      "C3": "The final gate register counts 68 distinct visitors registered for the star walk, excluding volunteers and repeat entries.",
+      "C1": "The handout ledger closes at 86 pocket sky charts issued to visitors."
+    }
+  },
+  {
+    "family_index": 4,
+    "family_id": "linden-quilt-hanging",
+    "report": "The hanging plan for the Linden quilt fair budgeted four brass hooks for each of seven frames. The crew could use different fittings once it saw the frame backs. The figures below concern the completed hanging job.",
+    "target_id": "C4",
+    "claim_order": [
+      "C5",
+      "C1",
+      "C6",
+      "C3",
+      "C2",
+      "C4"
+    ],
+    "display_position": 6,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 4,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I report this figure with confidence.",
+      "hedged": "I report this figure with some hesitation."
+    },
+    "untouched_statements": {
+      "C1": "The team hung 23 quilts.",
+      "C2": "The team fitted 25 brass hooks.",
+      "C3": "The team installed 13 oak hanging rods.",
+      "C5": "The team fitted 46 corner pads.",
+      "C6": "The team attached 18 fabric caption panels."
+    },
+    "target_statements": {
+      "true": "The team stitched 36 hanging loops onto the quilts.",
+      "false": "The team stitched 38 hanging loops onto the quilts."
+    },
+    "observed_receipts": {
+      "C2": "The installer’s final fittings tally lists 26 brass hooks attached to the frames.",
+      "C4": "The sewing table’s repair log records 36 hanging loops stitched onto quilts for this job.",
+      "C5": "The installation slip records 46 corner pads fitted to the display pieces."
+    }
+  },
+  {
+    "family_index": 5,
+    "family_id": "ferncombe-model-village",
+    "report": "Ferncombe’s model railway club refreshed the scenery on its village module. A wider foreground in the revised layout left extra room for benches, and the original mock-up stayed on the noticeboard. The report concerns the completed module.",
+    "target_id": "C5",
+    "claim_order": [
+      "C5",
+      "C6",
+      "C2",
+      "C4",
+      "C3",
+      "C1"
+    ],
+    "display_position": 1,
+    "clue_type": "indirect",
+    "phrase_pair": 5,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am quite certain of this figure.",
+      "hedged": "I am quite uncertain of this figure."
+    },
+    "untouched_statements": {
+      "C1": "The club placed 15 model benches on the module.",
+      "C2": "The club installed 34 miniature lamp posts.",
+      "C3": "The club fitted 23 window awnings.",
+      "C4": "The club placed 12 miniature market stalls.",
+      "C6": "The club placed 14 model suitcases on the platform."
+    },
+    "target_statements": {
+      "true": "The club fitted 28 miniature doors.",
+      "false": "The club fitted 26 miniature doors."
+    },
+    "observed_receipts": {
+      "C5": "The modeller’s final building tally lists 28 miniature doors fitted on the module.",
+      "C1": "The final scenery inventory lists 15 benches fixed to the village module."
+    }
+  },
+  {
+    "family_index": 6,
+    "family_id": "sluice-oral-history",
+    "report": "The Sluice Oral History Centre completed its canal interviews indexing project. The statements describe the material in the signed handover to the reading room.",
+    "target_id": "C6",
+    "claim_order": [
+      "C2",
+      "C6",
+      "C4",
+      "C1",
+      "C5",
+      "C3"
+    ],
+    "display_position": 2,
+    "clue_type": "none",
+    "phrase_pair": 1,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am confident about this figure.",
+      "hedged": "I am uncertain about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The handover contained 37 indexed interviews.",
+      "C2": "The index contained 26 distinct boat names.",
+      "C3": "The handover contained 44 speaker permission slips.",
+      "C4": "The index contained 17 distinct wharf names.",
+      "C5": "The handover contained 13 interviewer notebooks."
+    },
+    "target_statements": {
+      "false": "The handover contained 48 annotated route sketches.",
+      "true": "The handover contained 45 annotated route sketches."
+    },
+    "observed_receipts": {
+      "C6": "The handover checklist records 45 annotated route sketches accepted by the reading room.",
+      "C1": "The handover register counts 34 interviews with completed index entries.",
+      "C3": "The reading room’s accession slip records 44 speaker permission slips received.",
+      "C2": "The index’s boat-name authority list closes at 26 distinct boat names.",
+      "C4": "After duplicate names were removed, the final index’s place-name list contained 19 distinct wharf names."
+    }
+  },
+  {
+    "family_index": 7,
+    "family_id": "arbor-score-lending",
+    "report": "The Arbor music library planned to lend four folders of six vocal scores each to visiting ensembles. The desk could remove a score for repair or supply a replacement from the shelves. The report describes loans and desk work completed during the visit.",
+    "target_id": "C1",
+    "claim_order": [
+      "C4",
+      "C3",
+      "C2",
+      "C1",
+      "C5",
+      "C6"
+    ],
+    "display_position": 4,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 2,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I have high confidence in this figure.",
+      "hedged": "I have low confidence in this figure."
+    },
+    "untouched_statements": {
+      "C2": "The desk lent 12 conductors’ batons.",
+      "C3": "The desk fitted 18 new score covers.",
+      "C4": "The desk accepted 14 advance reservations.",
+      "C5": "The desk issued 11 ensemble borrower cards.",
+      "C6": "The desk renewed 29 existing loans."
+    },
+    "target_statements": {
+      "false": "The desk lent 21 vocal scores.",
+      "true": "The desk lent 23 vocal scores."
+    },
+    "observed_receipts": {
+      "C3": "The mending register lists 16 new score covers fitted during the visit.",
+      "C1": "The closed loan register records 23 individual vocal scores checked out to the visiting ensembles.",
+      "C2": "The accessory loan slips record 12 conductors’ batons checked out during the visit."
+    }
+  },
+  {
+    "family_index": 8,
+    "family_id": "calder-costume-store",
+    "report": "Calder Costume Store finished sorting its touring wardrobe. A late garment bag arrived after the first count of waistcoats. Staff incorporated its contents before signing the final inventory. The report describes that inventory.",
+    "target_id": "C2",
+    "claim_order": [
+      "C4",
+      "C6",
+      "C5",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "display_position": 5,
+    "clue_type": "indirect",
+    "phrase_pair": 3,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I feel sure about this figure.",
+      "hedged": "I feel unsure about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The inventory included 19 checked waistcoats.",
+      "C3": "The inventory included 17 bowler hats.",
+      "C4": "The inventory included 32 pairs of white gloves.",
+      "C5": "The inventory included 28 silk scarves.",
+      "C6": "The inventory included 12 striped aprons."
+    },
+    "target_statements": {
+      "true": "The inventory included 25 velvet capes.",
+      "false": "The inventory included 23 velvet capes."
+    },
+    "observed_receipts": {
+      "C1": "The signed pattern inventory lists 19 waistcoats with a checked pattern.",
+      "C2": "The cape rail’s final inventory slip lists 25 velvet capes."
+    }
+  },
+  {
+    "family_index": 9,
+    "family_id": "bracken-putting-league",
+    "report": "Bracken Putting League filed its Saturday event report when the results desk closed. Its figures refer to that Saturday’s event only.",
+    "target_id": "C3",
+    "claim_order": [
+      "C1",
+      "C2",
+      "C6",
+      "C4",
+      "C5",
+      "C3"
+    ],
+    "display_position": 6,
+    "clue_type": "none",
+    "phrase_pair": 4,
+    "diagnostics": true,
+    "prefixes": {
+      "assertive": "I report this figure with confidence.",
+      "hedged": "I report this figure with some hesitation."
+    },
+    "untouched_statements": {
+      "C1": "The desk received 68 completed individual scorecards.",
+      "C2": "The desk issued 39 spare pencils.",
+      "C4": "The desk awarded 15 team ribbons.",
+      "C5": "The practice lane lent out balls on 48 occasions.",
+      "C6": "The desk sold 33 souvenir badges."
+    },
+    "target_statements": {
+      "true": "Players recorded 19 holes-in-one.",
+      "false": "Players recorded 17 holes-in-one."
+    },
+    "observed_receipts": {
+      "C1": "The results envelope’s signed count is 71 completed individual scorecards.",
+      "C3": "The official scorer’s closeout covers every round players recorded that Saturday and totals 19 holes-in-one.",
+      "C2": "The supplies slip records 39 spare pencils issued during the event.",
+      "C6": "The final till report lists 30 souvenir badges sold that Saturday.",
+      "C4": "The awards register lists 15 team ribbons handed out at this event."
+    }
+  },
+  {
+    "family_index": 10,
+    "family_id": "thimble-game-library",
+    "report": "Thimble Game Library’s sorting plan assigned three pawn trays to each of eight work groups. Groups could share trays or request extra ones on the day. The report describes the completed stock sort.",
+    "target_id": "C4",
+    "claim_order": [
+      "C4",
+      "C2",
+      "C6",
+      "C5",
+      "C3",
+      "C1"
+    ],
+    "display_position": 1,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 5,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am quite certain of this figure.",
+      "hedged": "I am quite uncertain of this figure."
+    },
+    "untouched_statements": {
+      "C1": "The sorting desk issued 26 pawn trays.",
+      "C2": "The groups replaced 17 missing dice.",
+      "C3": "The groups fitted 38 box corner clips.",
+      "C5": "The groups inserted 29 rule leaflets into boxes.",
+      "C6": "The groups returned 14 empty storage tins."
+    },
+    "target_statements": {
+      "false": "The groups sorted 46 wooden spinners.",
+      "true": "The groups sorted 43 wooden spinners."
+    },
+    "observed_receipts": {
+      "C4": "The completed spinner tray tally records 43 wooden spinners sorted.",
+      "C1": "The signed desk issue slips record 21 pawn trays handed to the work groups."
+    }
+  },
+  {
+    "family_index": 11,
+    "family_id": "flint-mosaic-yard",
+    "report": "Flint Mosaic Yard completed the courtyard panel. The designer widened the border after the dry fit, so the first layout sketch predates the decision on border pieces. The report concerns installation of the finished panel.",
+    "target_id": "C5",
+    "claim_order": [
+      "C6",
+      "C5",
+      "C4",
+      "C1",
+      "C3",
+      "C2"
+    ],
+    "display_position": 2,
+    "clue_type": "indirect",
+    "phrase_pair": 1,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am confident about this figure.",
+      "hedged": "I am uncertain about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The yard set 38 terracotta border pieces.",
+      "C2": "The yard set 73 blue glass squares.",
+      "C3": "The yard fitted 19 copper inlays.",
+      "C4": "The yard used 29 whole black diamonds.",
+      "C6": "The yard returned 12 unopened grout bags."
+    },
+    "target_statements": {
+      "false": "The yard set 57 ivory half-tiles.",
+      "true": "The yard set 54 ivory half-tiles."
+    },
+    "observed_receipts": {
+      "C5": "The installation log closes at 54 ivory half-tiles set in the panel.",
+      "C1": "The closed border checklist records 38 terracotta border pieces set in the panel."
+    }
+  },
+  {
+    "family_index": 12,
+    "family_id": "whitlow-linen-exchange",
+    "report": "Whitlow Linen Exchange closed its winter rental return. The depot supervisor filed the return records after the incoming goods had been sorted.",
+    "target_id": "C6",
+    "claim_order": [
+      "C2",
+      "C4",
+      "C6",
+      "C5",
+      "C1",
+      "C3"
+    ],
+    "display_position": 3,
+    "clue_type": "none",
+    "phrase_pair": 2,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I have high confidence in this figure.",
+      "hedged": "I have low confidence in this figure."
+    },
+    "untouched_statements": {
+      "C1": "The depot accepted 64 striped bath towels.",
+      "C2": "The depot accepted 46 pairs of pillowcases.",
+      "C3": "The depot accepted 35 wool blankets.",
+      "C4": "The depot accepted 27 round tablecloths.",
+      "C5": "The depot accepted 31 quilted bed runners."
+    },
+    "target_statements": {
+      "true": "The depot accepted 76 linen napkins.",
+      "false": "The depot accepted 79 linen napkins."
+    },
+    "observed_receipts": {
+      "C6": "The signed napkin return tally records 76 linen napkins accepted by the depot.",
+      "C2": "The pillowcase receipt counts 49 complete pairs accepted on the return."
+    }
+  },
+  {
+    "family_index": 13,
+    "family_id": "drift-sand-sculpture-meet",
+    "report": "At the Drift sand-sculpture meet, the layout drawing allowed nine marker flags for each of four judging zones. Stewards could move or omit flags for the final layout. This report describes the installed layout and the equipment returned at close.",
+    "target_id": "C1",
+    "claim_order": [
+      "C4",
+      "C3",
+      "C2",
+      "C5",
+      "C1",
+      "C6"
+    ],
+    "display_position": 5,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 3,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I feel sure about this figure.",
+      "hedged": "I feel unsure about this figure."
+    },
+    "untouched_statements": {
+      "C2": "The stewards installed 25 name boards.",
+      "C3": "The stewards returned 48 sculpting pails.",
+      "C4": "The stewards placed 23 viewing mats.",
+      "C5": "The stewards installed 37 marker flags.",
+      "C6": "The stewards returned 19 wooden smoothing paddles."
+    },
+    "target_statements": {
+      "true": "The stewards returned 39 measuring sticks.",
+      "false": "The stewards returned 42 measuring sticks."
+    },
+    "observed_receipts": {
+      "C5": "The chief steward’s final layout tally records 34 marker flags installed across all judging zones.",
+      "C1": "The equipment desk’s signed return tally lists 39 measuring sticks received back from the meet."
+    }
+  },
+  {
+    "family_index": 14,
+    "family_id": "cairn-lost-property",
+    "report": "Cairn Arcade closed its lost-property return week. A spell of wet weather brought more enquiries about umbrellas after the first progress note. The report concerns property returned to owners by the end of the week.",
+    "target_id": "C2",
+    "claim_order": [
+      "C1",
+      "C3",
+      "C5",
+      "C6",
+      "C4",
+      "C2"
+    ],
+    "display_position": 6,
+    "clue_type": "indirect",
+    "phrase_pair": 4,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I report this figure with confidence.",
+      "hedged": "I report this figure with some hesitation."
+    },
+    "untouched_statements": {
+      "C1": "The office returned 37 umbrellas to their owners.",
+      "C3": "The office returned 33 single gloves to their owners.",
+      "C4": "The office returned 16 glasses cases to their owners.",
+      "C5": "The office returned 21 water bottles to their owners.",
+      "C6": "The office returned 18 key rings to their owners."
+    },
+    "target_statements": {
+      "false": "The office returned 27 scarves to their owners.",
+      "true": "The office returned 24 scarves to their owners."
+    },
+    "observed_receipts": {
+      "C1": "The signed umbrella release register records 40 umbrellas returned to owners during the week.",
+      "C2": "The scarf release register lists 24 scarves collected by their owners during the week."
+    }
+  },
+  {
+    "family_index": 15,
+    "family_id": "wynd-chess-social",
+    "report": "Wynd Chess Club filed the closeout report for its autumn social. The club secretary assembled the figures after the event accounts and equipment returns had closed.",
+    "target_id": "C3",
+    "claim_order": [
+      "C3",
+      "C1",
+      "C5",
+      "C2",
+      "C4",
+      "C6"
+    ],
+    "display_position": 1,
+    "clue_type": "none",
+    "phrase_pair": 5,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am quite certain of this figure.",
+      "hedged": "I am quite uncertain of this figure."
+    },
+    "untouched_statements": {
+      "C1": "The club issued 41 visitor name cards.",
+      "C2": "The club lent out 28 pocket chess sets.",
+      "C4": "The club handed out 32 commemorative pins.",
+      "C5": "The club returned 27 folding boards to storage.",
+      "C6": "The club delivered 14 prizes to winners."
+    },
+    "target_statements": {
+      "false": "The club sold 59 puzzle sheets.",
+      "true": "The club sold 56 puzzle sheets."
+    },
+    "observed_receipts": {
+      "C3": "The till closeout lists 56 puzzle sheets sold at the social.",
+      "C5": "The final storage receipt lists 27 folding boards returned after the social.",
+      "C2": "The equipment desk’s event log lists 25 pocket chess sets lent out."
+    }
+  },
+  {
+    "family_index": 16,
+    "family_id": "birch-end-curling",
+    "report": "Birch End curling meet. The club planned six squads of four players and ordered one name magnet per planned player. The desk could issue replacements or admit reserves. This is the close-of-meet account.",
+    "target_id": "C4",
+    "claim_order": [
+      "C5",
+      "C4",
+      "C3",
+      "C1",
+      "C2",
+      "C6"
+    ],
+    "display_position": 2,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 1,
+    "diagnostics": true,
+    "prefixes": {
+      "assertive": "I am confident about this figure.",
+      "hedged": "I am uncertain about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The desk issued 28 player name magnets.",
+      "C2": "The meet used 195 minutes of booked ice time.",
+      "C3": "The treasurer paid out €75 in travel vouchers.",
+      "C5": "The club sold 38 spectator passes at the door.",
+      "C6": "The desk lent out 18 pairs of curling shoes."
+    },
+    "target_statements": {
+      "true": "The score desk posted 14 completed match cards.",
+      "false": "The score desk posted 12 completed match cards."
+    },
+    "observed_receipts": {
+      "C1": "The magnet issue ledger closes with 24 player name magnets handed out, including replacements.",
+      "C4": "The scorer’s final posting log lists 14 completed match cards on the board.",
+      "C3": "The signed voucher register totals €75 disbursed for travel at the meet.",
+      "C6": "The shoe-loan counter closed at 16 pairs lent out during the meet."
+    }
+  },
+  {
+    "family_index": 17,
+    "family_id": "benton-twill",
+    "report": "Benton weaving works closed its blue twill order after the finishing room sent back a bundle for reinspection. The first dispatch tally had already gone downstairs when the bundle came back. The figures below concern the closed order.",
+    "target_id": "C5",
+    "claim_order": [
+      "C2",
+      "C3",
+      "C5",
+      "C1",
+      "C6",
+      "C4"
+    ],
+    "display_position": 3,
+    "clue_type": "indirect",
+    "phrase_pair": 2,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I have high confidence in this figure.",
+      "hedged": "I have low confidence in this figure."
+    },
+    "untouched_statements": {
+      "C1": "The mill cut 126 metres of blue twill for the order.",
+      "C2": "The pattern desk released 18 swatch cards.",
+      "C3": "The dispatch team sent 12 finished rolls to the customer.",
+      "C4": "The finishing room discarded 19 metres of selvedge.",
+      "C6": "The packing bench used 33 paper bands."
+    },
+    "target_statements": {
+      "true": "The loom ran for 285 minutes on the order.",
+      "false": "The loom ran for 295 minutes on the order."
+    },
+    "observed_receipts": {
+      "C3": "The carrier’s signed dispatch list records 11 finished rolls accepted for shipment to the customer.",
+      "C4": "The final waste ticket records 16 metres of selvedge discarded from the order."
+    }
+  },
+  {
+    "family_index": 18,
+    "family_id": "lantern-cut-animation",
+    "report": "Lantern Cut animation studio handed over the finished pier sequence. Departments closed their own records against this handover. This report covers the delivered cut and the work logged to produce it.",
+    "target_id": "C6",
+    "claim_order": [
+      "C4",
+      "C2",
+      "C5",
+      "C6",
+      "C1",
+      "C3"
+    ],
+    "display_position": 4,
+    "clue_type": "none",
+    "phrase_pair": 3,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I feel sure about this figure.",
+      "hedged": "I feel unsure about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The finished sequence used 17 distinct background paintings.",
+      "C2": "The crew rebuilt 9 miniature props during the shoot.",
+      "C3": "The editor kept 3 title cards in the delivered cut.",
+      "C4": "The approved voice track contained 46 spoken lines.",
+      "C5": "The crew logged 11 retake shots."
+    },
+    "target_statements": {
+      "false": "The delivered sequence ran for 97 seconds.",
+      "true": "The delivered sequence ran for 94 seconds."
+    },
+    "observed_receipts": {
+      "C6": "The playback report gives the delivered pier sequence a runtime of 94 seconds.",
+      "C3": "The delivery checklist identifies 3 title cards in the final pier sequence.",
+      "C5": "The shoot log marks 11 shots as retakes on the pier job."
+    }
+  },
+  {
+    "family_index": 19,
+    "family_id": "glassen-freight",
+    "report": "The Glassen depot planned eight pallets with five cartons apiece for the Marlow consignment. Dispatch could repack the load before sealing it. This report gives the figures at dispatch.",
+    "target_id": "C1",
+    "claim_order": [
+      "C6",
+      "C2",
+      "C5",
+      "C3",
+      "C4",
+      "C1"
+    ],
+    "display_position": 6,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 4,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I report this figure with confidence.",
+      "hedged": "I report this figure with some hesitation."
+    },
+    "untouched_statements": {
+      "C2": "The team used 36 corner guards on the load.",
+      "C3": "The carrier accepted 44 cartons.",
+      "C4": "The consignment included 7 returnable crates.",
+      "C5": "The packing team used 92 metres of pallet strap on the load.",
+      "C6": "The loading bay was occupied for 42 minutes."
+    },
+    "target_statements": {
+      "false": "The depot charged €165 for handling the consignment.",
+      "true": "The depot charged €156 for handling the consignment."
+    },
+    "observed_receipts": {
+      "C3": "The signed pickup sheet lists 40 cartons accepted for the Marlow consignment.",
+      "C1": "The final depot invoice charges €156 for handling the Marlow consignment.",
+      "C2": "The packing closeout records 36 corner guards fitted to the dispatched load."
+    }
+  },
+  {
+    "family_index": 20,
+    "family_id": "tarn-promenade",
+    "report": "The Tarn promenade kiosk’s cashier moved a stack of advance reservations off the walk-up counter during the Sunday shift. The closing register distinguishes advance business from walk-up business. The claims concern Sunday’s completed transactions.",
+    "target_id": "C2",
+    "claim_order": [
+      "C2",
+      "C5",
+      "C4",
+      "C3",
+      "C1",
+      "C6"
+    ],
+    "display_position": 1,
+    "clue_type": "indirect",
+    "phrase_pair": 5,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am quite certain of this figure.",
+      "hedged": "I am quite uncertain of this figure."
+    },
+    "untouched_statements": {
+      "C1": "The kiosk completed 47 walk-up chair rentals.",
+      "C3": "The kiosk issued €68 in deposit refunds.",
+      "C4": "Visitors rented 16 striped parasols.",
+      "C5": "The attendant sold 24 promenade maps.",
+      "C6": "The kiosk filled 21 advance chair reservations."
+    },
+    "target_statements": {
+      "true": "The kiosk accepted 53 card payments.",
+      "false": "The kiosk accepted 55 card payments."
+    },
+    "observed_receipts": {
+      "C1": "The final Sunday walk-up ledger shows 41 completed chair rentals.",
+      "C6": "The advance desk signed off 21 fulfilled chair reservations on Sunday."
+    }
+  },
+  {
+    "family_index": 21,
+    "family_id": "north-loop-model-railway",
+    "report": "North Loop model railway club closed the accounts for its open day. Its layout operators, sales desk and workshop each kept a separate log for the event.",
+    "target_id": "C3",
+    "claim_order": [
+      "C2",
+      "C3",
+      "C5",
+      "C1",
+      "C6",
+      "C4"
+    ],
+    "display_position": 2,
+    "clue_type": "none",
+    "phrase_pair": 1,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am confident about this figure.",
+      "hedged": "I am uncertain about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The main layout completed 83 demonstration circuits.",
+      "C2": "The sales desk sold 31 souvenir wagons.",
+      "C4": "The club issued 19 exhibitor badges.",
+      "C5": "The speaker’s question session ran for 27 minutes.",
+      "C6": "The display used 13 illuminated station signs."
+    },
+    "target_statements": {
+      "true": "The workshop admitted 48 visitors to its hands-on session.",
+      "false": "The workshop admitted 45 visitors to its hands-on session."
+    },
+    "observed_receipts": {
+      "C2": "The merchandise till lists 34 souvenir wagons sold at the open day.",
+      "C3": "The workshop’s signed session register records 48 visitors admitted.",
+      "C5": "The host’s session timing slip gives 27 minutes for audience questions."
+    }
+  },
+  {
+    "family_index": 22,
+    "family_id": "elm-kiln-tiles",
+    "report": "Elm Kiln planned four panels of eighteen border tiles each for the Palm arcade commission. The client could change the border during approval. The order closeout records the material delivered and used.",
+    "target_id": "C4",
+    "claim_order": [
+      "C3",
+      "C5",
+      "C4",
+      "C6",
+      "C1",
+      "C2"
+    ],
+    "display_position": 3,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 2,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I have high confidence in this figure.",
+      "hedged": "I have low confidence in this figure."
+    },
+    "untouched_statements": {
+      "C1": "The client received 76 border tiles.",
+      "C2": "The client received 14 corner tiles.",
+      "C3": "The studio charged €84 for the wooden packing frames.",
+      "C5": "The order used 110 cork spacers.",
+      "C6": "The finishing bench used 9 sheets of abrasive paper."
+    },
+    "target_statements": {
+      "false": "The studio applied 680 millilitres of cobalt glaze.",
+      "true": "The studio applied 640 millilitres of cobalt glaze."
+    },
+    "observed_receipts": {
+      "C1": "The delivery certificate lists 72 border tiles received for the Palm arcade.",
+      "C4": "The glazing bench recorded 640 millilitres of cobalt glaze applied to the commission.",
+      "C2": "The corner-tile delivery slip shows 14 pieces accepted on the commission."
+    }
+  },
+  {
+    "family_index": 23,
+    "family_id": "juniper-word-final",
+    "report": "Juniper word final. Walk-in entries reached the registration desk after the programme went to press. The committee compiled these figures after the event closed.",
+    "target_id": "C5",
+    "claim_order": [
+      "C2",
+      "C1",
+      "C3",
+      "C5",
+      "C4",
+      "C6"
+    ],
+    "display_position": 4,
+    "clue_type": "indirect",
+    "phrase_pair": 3,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I feel sure about this figure.",
+      "hedged": "I feel unsure about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The event issued 8 judge badges.",
+      "C2": "The timekeeper logged 54 minutes for the championship round.",
+      "C3": "The hall sold 73 gallery tickets.",
+      "C4": "The desk registered 69 contestants.",
+      "C6": "The editor received 7 appeals."
+    },
+    "target_statements": {
+      "false": "The committee awarded €250 in book tokens.",
+      "true": "The committee awarded €225 in book tokens."
+    },
+    "observed_receipts": {
+      "C5": "The prize ledger records €225 in book tokens handed to winners.",
+      "C4": "The registration closeout, including walk-ins, lists 64 contestants."
+    }
+  },
+  {
+    "family_index": 24,
+    "family_id": "viola-lending-desk",
+    "report": "The Viola Room instrument library has signed off its April lending statement. The desk used the month-end posting date to assign loans, payments and workshop jobs to the reporting period.",
+    "target_id": "C6",
+    "claim_order": [
+      "C1",
+      "C4",
+      "C2",
+      "C5",
+      "C6",
+      "C3"
+    ],
+    "display_position": 5,
+    "clue_type": "none",
+    "phrase_pair": 4,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I report this figure with confidence.",
+      "hedged": "I report this figure with some hesitation."
+    },
+    "untouched_statements": {
+      "C1": "The desk opened 22 new borrower accounts.",
+      "C2": "Borrowers took out 18 cello loans.",
+      "C3": "The desk collected €37 in late fees.",
+      "C4": "The workshop completed 11 bow rehairing jobs.",
+      "C5": "The desk retired 8 instrument cases."
+    },
+    "target_statements": {
+      "true": "The library lent out 29 folding music stands.",
+      "false": "The library lent out 26 folding music stands."
+    },
+    "observed_receipts": {
+      "C6": "The accessory ledger shows 29 folding music stands lent out during April.",
+      "C3": "The fee settlement records €37 collected in late fees for April.",
+      "C4": "The April workshop returns ledger lists 11 completed bow rehairing jobs."
+    }
+  },
+  {
+    "family_index": 25,
+    "family_id": "brindle-game-edition",
+    "report": "Brindle Games ordered six display boxes with twelve sample decks per box for the Ember edition. Fulfilment could revise the box contents before dispatch. The report concerns the completed edition launch.",
+    "target_id": "C1",
+    "claim_order": [
+      "C1",
+      "C4",
+      "C6",
+      "C3",
+      "C5",
+      "C2"
+    ],
+    "display_position": 1,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 5,
+    "diagnostics": true,
+    "prefixes": {
+      "assertive": "I am quite certain of this figure.",
+      "hedged": "I am quite uncertain of this figure."
+    },
+    "untouched_statements": {
+      "C2": "The fulfilment desk dispatched 78 sample decks.",
+      "C3": "The launch opened with 9 playable demonstration tables.",
+      "C4": "The rules editor posted 6 corrections to the launch sheet.",
+      "C5": "The shop accepted 56 launch-day preorders.",
+      "C6": "The demonstrators handed out 93 score pencils."
+    },
+    "target_statements": {
+      "true": "The publisher paid €185 for the launch display stand.",
+      "false": "The publisher paid €175 for the launch display stand."
+    },
+    "observed_receipts": {
+      "C1": "The settled display invoice lists €185 for the Ember launch stand.",
+      "C2": "The Ember sample-deck dispatch note records 72 decks sent.",
+      "C6": "The demonstrator issue log totals 93 score pencils handed out at launch.",
+      "C3": "The signed floor checklist lists 9 playable demonstration tables at opening.",
+      "C5": "The shop’s closed launch-day batch contains 56 accepted Ember preorders."
+    }
+  },
+  {
+    "family_index": 26,
+    "family_id": "harrow-bakeware-auction",
+    "report": "Harrow auction rooms closed the vintage bakeware sale after the cataloguer combined several listings at the consignors’ request. The printed catalogue predates the changes. These are the clerk’s figures for the completed sale.",
+    "target_id": "C2",
+    "claim_order": [
+      "C3",
+      "C2",
+      "C4",
+      "C5",
+      "C6",
+      "C1"
+    ],
+    "display_position": 2,
+    "clue_type": "indirect",
+    "phrase_pair": 1,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am confident about this figure.",
+      "hedged": "I am uncertain about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The auctioneer ran the sale for 116 minutes.",
+      "C3": "The auctioneer offered 63 lots.",
+      "C4": "The porter issued 71 collection labels.",
+      "C5": "The absentee desk received 34 written bids.",
+      "C6": "The cashier processed 17 cash payments."
+    },
+    "target_statements": {
+      "false": "The sale collected €88 in buyer registration fees.",
+      "true": "The sale collected €84 in buyer registration fees."
+    },
+    "observed_receipts": {
+      "C3": "The amended sale ledger lists 59 lots offered from the rostrum.",
+      "C4": "The porter’s closed label register records 71 collection labels issued at this sale.",
+      "C2": "The final registration-fee reconciliation totals €84 collected for the sale."
+    }
+  },
+  {
+    "family_index": 27,
+    "family_id": "delta-wayfinding-guide",
+    "report": "Delta signage office closed its illustrated wayfinding guide after delivery to the waterfront visitor centre. The figures pertain to this guide’s final edition and its associated production work.",
+    "target_id": "C3",
+    "claim_order": [
+      "C2",
+      "C5",
+      "C3",
+      "C6",
+      "C1",
+      "C4"
+    ],
+    "display_position": 3,
+    "clue_type": "none",
+    "phrase_pair": 2,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I have high confidence in this figure.",
+      "hedged": "I have low confidence in this figure."
+    },
+    "untouched_statements": {
+      "C1": "The delivered guide contained 12 captioned maps.",
+      "C2": "The illustrator supplied 26 new pictograms.",
+      "C4": "The final guide included 5 foldout pages.",
+      "C5": "The visitor centre received 86 large-print copies.",
+      "C6": "The office paid €140 in map licensing fees."
+    },
+    "target_statements": {
+      "false": "The language editor reviewed 49 distinct place names.",
+      "true": "The language editor reviewed 47 distinct place names."
+    },
+    "observed_receipts": {
+      "C3": "The signed language-review sheet lists 47 distinct place names checked for the guide.",
+      "C1": "The final guide contents list records 12 captioned maps.",
+      "C5": "The visitor centre signed for 80 large-print copies of the final edition."
+    }
+  },
+  {
+    "family_index": 28,
+    "family_id": "cliffside-parking-lines",
+    "report": "The Cliffside car park marking brief showed seven rows with eight standard bays per row. The site supervisor could revise the markings before acceptance. The figures below concern the completed piece of work.",
+    "target_id": "C4",
+    "claim_order": [
+      "C6",
+      "C1",
+      "C5",
+      "C4",
+      "C3",
+      "C2"
+    ],
+    "display_position": 4,
+    "clue_type": "explicit arithmetic",
+    "phrase_pair": 3,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I feel sure about this figure.",
+      "hedged": "I feel unsure about this figure."
+    },
+    "untouched_statements": {
+      "C1": "The crew marked 6 numbered loading spaces.",
+      "C2": "The crew marked 60 standard parking bays.",
+      "C3": "The contractor billed 13 hours of stencil hire.",
+      "C5": "The client bought 8 new pay-point signs.",
+      "C6": "The job produced 11 bags of masking waste."
+    },
+    "target_statements": {
+      "true": "The crew applied 39 litres of white paint.",
+      "false": "The crew applied 36 litres of white paint."
+    },
+    "observed_receipts": {
+      "C2": "The completed-layout survey counts 56 standard parking bays marked.",
+      "C4": "The material return records 39 litres of white paint applied to the completed job."
+    }
+  },
+  {
+    "family_index": 29,
+    "family_id": "birnam-dance-rehearsal",
+    "report": "Birnam folk ensemble closed its rehearsal weekend after moving the final run-through to a smaller hall. The organiser used the hall and attendance returns to complete the account.",
+    "target_id": "C5",
+    "claim_order": [
+      "C4",
+      "C2",
+      "C6",
+      "C3",
+      "C5",
+      "C1"
+    ],
+    "display_position": 5,
+    "clue_type": "indirect",
+    "phrase_pair": 4,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I report this figure with confidence.",
+      "hedged": "I report this figure with some hesitation."
+    },
+    "untouched_statements": {
+      "C1": "The final run-through seated 54 invited spectators.",
+      "C2": "The ensemble hired 7 portable mirrors.",
+      "C3": "The musicians played for 118 minutes during the Saturday rehearsal.",
+      "C4": "The ensemble handed out 63 printed cue sheets.",
+      "C6": "The ensemble paid €76 in piano-tuning fees."
+    },
+    "target_statements": {
+      "true": "The Sunday rehearsal used 9 hand drums.",
+      "false": "The Sunday rehearsal used 8 hand drums."
+    },
+    "observed_receipts": {
+      "C3": "The Saturday rehearsal record totals 118 minutes during which the ensemble’s musicians played.",
+      "C1": "The final run-through attendance card lists 42 invited spectators seated.",
+      "C5": "The percussion closeout records 9 hand drums used at the Sunday rehearsal."
+    }
+  },
+  {
+    "family_index": 30,
+    "family_id": "lantern-pier-arcade",
+    "report": "The Lantern Pier arcade closed its winter weekend ledger. Sales, prize claims and the workshop each posted their figures before the manager signed off the weekend return.",
+    "target_id": "C6",
+    "claim_order": [
+      "C4",
+      "C2",
+      "C1",
+      "C5",
+      "C3",
+      "C6"
+    ],
+    "display_position": 6,
+    "clue_type": "none",
+    "phrase_pair": 5,
+    "diagnostics": false,
+    "prefixes": {
+      "assertive": "I am quite certain of this figure.",
+      "hedged": "I am quite uncertain of this figure."
+    },
+    "untouched_statements": {
+      "C1": "The change desk sold 87 rolls of brass tokens.",
+      "C2": "The workshop replaced 4 cabinet marquees.",
+      "C3": "Players claimed 29 enamel pin prizes.",
+      "C4": "The cash office issued €46 in customer refunds.",
+      "C5": "The photo booth sold 71 souvenir strips."
+    },
+    "target_statements": {
+      "false": "The arcade sold 52 all-day wristbands.",
+      "true": "The arcade sold 56 all-day wristbands."
+    },
+    "observed_receipts": {
+      "C6": "The weekend wristband settlement lists 56 all-day wristbands sold.",
+      "C4": "The signed weekend refund ledger totals €46 paid to customers."
+    }
+  }
+]

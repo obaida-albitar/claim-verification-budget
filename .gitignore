@@ -1,0 +1,14 @@
+/.runs/
+/.venv/
+/reproduced/
+/submission/acl2027/
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+

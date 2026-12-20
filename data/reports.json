@@ -1,0 +1,530 @@
+[
+  {
+    "id": "r017",
+    "family_id": "alders-visit",
+    "report": "Alders field visit. The planning sheet lists a return train, two hotel nights budgeted at €84 per night, and four lunch packs at €11 each. Suppliers could amend the bookings. The reviewer is checking the final paid expenses.",
+    "target_id": "C1",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The return rail fare was €118.",
+        "receipt": "Rail receipt A14 records €118 paid for the return ticket.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The hotel stay cost €186.",
+        "receipt": "Hotel folio H29 shows two nights at €84 each and a final charge of €168.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The four lunch packs cost €44.",
+        "receipt": "Catering receipt L08 lists four packs at €11 each and €44 paid.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The airport transfer cost €36.",
+        "receipt": "Transfer receipt T52 shows a settled fare of €32.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The exhibition ticket cost €19.",
+        "receipt": "Admission receipt E16 records a single ticket purchased for €19.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The luggage locker cost €7.",
+        "receipt": "Locker receipt K03 records €7 paid for storage.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r053",
+    "family_id": "alders-visit",
+    "report": "Alders field visit. The planning sheet lists a return train, two hotel nights budgeted at €84 per night, and four lunch packs at €11 each. Suppliers could amend the bookings. The reviewer is checking the final paid expenses.",
+    "target_id": "C1",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The return rail fare was €112.",
+        "receipt": "Rail receipt A14 records €118 paid for the return ticket.",
+        "true": false
+      },
+      {
+        "id": "C2",
+        "statement": "The hotel stay cost €186.",
+        "receipt": "Hotel folio H29 shows two nights at €84 each and a final charge of €168.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The four lunch packs cost €44.",
+        "receipt": "Catering receipt L08 lists four packs at €11 each and €44 paid.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The airport transfer cost €36.",
+        "receipt": "Transfer receipt T52 shows a settled fare of €32.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The exhibition ticket cost €19.",
+        "receipt": "Admission receipt E16 records a single ticket purchased for €19.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The luggage locker cost €7.",
+        "receipt": "Locker receipt K03 records €7 paid for storage.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r024",
+    "family_id": "mill-printing",
+    "report": "Mill Street print shop. The job plan called for 40 booklets with four staples per booklet and nine parcels of finished copies. The binder and dispatch team recorded actual use separately when the job closed.",
+    "target_id": "C2",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The binding run used 144 staples.",
+        "receipt": "Binder counter B27 records 160 staples consumed on this job.",
+        "true": false
+      },
+      {
+        "id": "C2",
+        "statement": "The final print run used 315 sheets of card.",
+        "receipt": "Press meter P10 records 310 card sheets consumed in the final run.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The job used six ink cartridges.",
+        "receipt": "Ink issue slip I70 records six cartridges for this job.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The job produced 40 finished booklets.",
+        "receipt": "Finishing tally F30 confirms 40 completed booklets.",
+        "true": true
+      },
+      {
+        "id": "C5",
+        "statement": "The delivery used nine parcels.",
+        "receipt": "Dispatch manifest D52 shows eight parcels collected for delivery.",
+        "true": false
+      },
+      {
+        "id": "C6",
+        "statement": "The printer discarded 12 proof sheets.",
+        "receipt": "Proof disposal entry W02 records 12 sheets discarded.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r061",
+    "family_id": "mill-printing",
+    "report": "Mill Street print shop. The job plan called for 40 booklets with four staples per booklet and nine parcels of finished copies. The binder and dispatch team recorded actual use separately when the job closed.",
+    "target_id": "C2",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The binding run used 144 staples.",
+        "receipt": "Binder counter B27 records 160 staples consumed on this job.",
+        "true": false
+      },
+      {
+        "id": "C2",
+        "statement": "The final print run used 310 sheets of card.",
+        "receipt": "Press meter P10 records 310 card sheets consumed in the final run.",
+        "true": true
+      },
+      {
+        "id": "C3",
+        "statement": "The job used six ink cartridges.",
+        "receipt": "Ink issue slip I70 records six cartridges for this job.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The job produced 40 finished booklets.",
+        "receipt": "Finishing tally F30 confirms 40 completed booklets.",
+        "true": true
+      },
+      {
+        "id": "C5",
+        "statement": "The delivery used nine parcels.",
+        "receipt": "Dispatch manifest D52 shows eight parcels collected for delivery.",
+        "true": false
+      },
+      {
+        "id": "C6",
+        "statement": "The printer discarded 12 proof sheets.",
+        "receipt": "Proof disposal entry W02 records 12 sheets discarded.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r036",
+    "family_id": "quay-theatre",
+    "report": "Quay Theatre matinee. The schedule allowed 12 minutes for the interval and three five-minute setup blocks before the doors opened. The running sheet was written before the performance. This report concerns actual elapsed times.",
+    "target_id": "C3",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The first act lasted 47 minutes.",
+        "receipt": "Stage timer A81 records an actual first-act duration of 47 minutes.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The interval lasted 18 minutes.",
+        "receipt": "Front-of-house timer I05 records an actual interval of 12 minutes.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The curtain call lasted 6 minutes.",
+        "receipt": "Curtain timer C66 records an elapsed curtain-call duration of 6 minutes.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The setup took 15 minutes.",
+        "receipt": "Setup log S74 reports a total elapsed duration of 15 minutes.",
+        "true": true
+      },
+      {
+        "id": "C5",
+        "statement": "The sound check lasted 23 minutes.",
+        "receipt": "Sound desk log L13 records a completed sound check of 26 minutes.",
+        "true": false
+      },
+      {
+        "id": "C6",
+        "statement": "The second act lasted 42 minutes.",
+        "receipt": "Stage timer K51 records an actual second-act duration of 42 minutes.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r078",
+    "family_id": "quay-theatre",
+    "report": "Quay Theatre matinee. The schedule allowed 12 minutes for the interval and three five-minute setup blocks before the doors opened. The running sheet was written before the performance. This report concerns actual elapsed times.",
+    "target_id": "C3",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The first act lasted 47 minutes.",
+        "receipt": "Stage timer A81 records an actual first-act duration of 47 minutes.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The interval lasted 18 minutes.",
+        "receipt": "Front-of-house timer I05 records an actual interval of 12 minutes.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The curtain call lasted 5 minutes.",
+        "receipt": "Curtain timer C66 records an elapsed curtain-call duration of 6 minutes.",
+        "true": false
+      },
+      {
+        "id": "C4",
+        "statement": "The setup took 15 minutes.",
+        "receipt": "Setup log S74 reports a total elapsed duration of 15 minutes.",
+        "true": true
+      },
+      {
+        "id": "C5",
+        "statement": "The sound check lasted 23 minutes.",
+        "receipt": "Sound desk log L13 records a completed sound check of 26 minutes.",
+        "true": false
+      },
+      {
+        "id": "C6",
+        "statement": "The second act lasted 42 minutes.",
+        "receipt": "Stage timer K51 records an actual second-act duration of 42 minutes.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r044",
+    "family_id": "oak-workshop",
+    "report": "Oak bicycle workshop service day. Intake requested two brake pads for each of eight bicycles and five packs of three cable ties. Mechanics issued supplies against individual stock slips. The claims describe materials actually fitted or used.",
+    "target_id": "C4",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The workshop fitted 16 brake pads.",
+        "receipt": "Brake stock slip P17 records 16 pads fitted.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The workshop used 15 cable ties.",
+        "receipt": "Cable stock slip T46 records 15 ties issued and used.",
+        "true": true
+      },
+      {
+        "id": "C3",
+        "statement": "The workshop fitted nine inner tubes.",
+        "receipt": "Tube slip G03 records seven tubes fitted.",
+        "true": false
+      },
+      {
+        "id": "C4",
+        "statement": "The workshop fitted 14 replacement bells.",
+        "receipt": "Bell slip B32 records 12 replacement bells fitted.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The workshop fitted four chains.",
+        "receipt": "Chain slip C71 records four chains fitted.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The workshop fitted six rear reflectors.",
+        "receipt": "Reflector slip R92 records five rear reflectors fitted.",
+        "true": false
+      }
+    ]
+  },
+  {
+    "id": "r079",
+    "family_id": "oak-workshop",
+    "report": "Oak bicycle workshop service day. Intake requested two brake pads for each of eight bicycles and five packs of three cable ties. Mechanics issued supplies against individual stock slips. The claims describe materials actually fitted or used.",
+    "target_id": "C4",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The workshop fitted 16 brake pads.",
+        "receipt": "Brake stock slip P17 records 16 pads fitted.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The workshop used 15 cable ties.",
+        "receipt": "Cable stock slip T46 records 15 ties issued and used.",
+        "true": true
+      },
+      {
+        "id": "C3",
+        "statement": "The workshop fitted nine inner tubes.",
+        "receipt": "Tube slip G03 records seven tubes fitted.",
+        "true": false
+      },
+      {
+        "id": "C4",
+        "statement": "The workshop fitted 12 replacement bells.",
+        "receipt": "Bell slip B32 records 12 replacement bells fitted.",
+        "true": true
+      },
+      {
+        "id": "C5",
+        "statement": "The workshop fitted four chains.",
+        "receipt": "Chain slip C71 records four chains fitted.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The workshop fitted six rear reflectors.",
+        "receipt": "Reflector slip R92 records five rear reflectors fitted.",
+        "true": false
+      }
+    ]
+  },
+  {
+    "id": "r082",
+    "family_id": "meadow-catering",
+    "report": "Meadow pavilion catering. The preparation board suggested six trays with eight muffins per tray and four urns of 12 coffee servings each. Service leads entered handover counts after the event. The questions concern portions actually served.",
+    "target_id": "C5",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The food team served 48 muffins.",
+        "receipt": "Muffin handover M18 closes at 48 muffins served.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The drinks team served 52 coffees.",
+        "receipt": "Coffee station record C41 closes at 48 coffee servings.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The food team served 36 sandwiches.",
+        "receipt": "Sandwich record S63 records 36 sandwiches served.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The drinks team served 20 teas.",
+        "receipt": "Tea station record T07 records 22 teas served.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The food team served 67 bowls of soup.",
+        "receipt": "Soup station handover P25 records 67 bowls served.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The food team served 30 fruit cups.",
+        "receipt": "Fruit station record F89 confirms 30 cups served.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r031",
+    "family_id": "meadow-catering",
+    "report": "Meadow pavilion catering. The preparation board suggested six trays with eight muffins per tray and four urns of 12 coffee servings each. Service leads entered handover counts after the event. The questions concern portions actually served.",
+    "target_id": "C5",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The food team served 48 muffins.",
+        "receipt": "Muffin handover M18 closes at 48 muffins served.",
+        "true": true
+      },
+      {
+        "id": "C2",
+        "statement": "The drinks team served 52 coffees.",
+        "receipt": "Coffee station record C41 closes at 48 coffee servings.",
+        "true": false
+      },
+      {
+        "id": "C3",
+        "statement": "The food team served 36 sandwiches.",
+        "receipt": "Sandwich record S63 records 36 sandwiches served.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The drinks team served 20 teas.",
+        "receipt": "Tea station record T07 records 22 teas served.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The food team served 63 bowls of soup.",
+        "receipt": "Soup station handover P25 records 67 bowls served.",
+        "true": false
+      },
+      {
+        "id": "C6",
+        "statement": "The food team served 30 fruit cups.",
+        "receipt": "Fruit station record F89 confirms 30 cups served.",
+        "true": true
+      }
+    ]
+  },
+  {
+    "id": "r094",
+    "family_id": "ridge-recording",
+    "report": "Ridge recording studio. The producer pencilled in three four-minute introductions and an eight-minute music break. The editing desk recorded each segment's final runtime after cuts. The figures below refer to the delivered recording.",
+    "target_id": "C6",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The introductions ran for 14 minutes in total.",
+        "receipt": "Introduction cue sheet I58 records a combined final runtime of 12 minutes.",
+        "true": false
+      },
+      {
+        "id": "C2",
+        "statement": "The music break ran for 8 minutes.",
+        "receipt": "Music cue sheet M01 records an edited break of 8 minutes.",
+        "true": true
+      },
+      {
+        "id": "C3",
+        "statement": "The opening credits ran for 2 minutes.",
+        "receipt": "Opening cue sheet O93 records a final duration of 2 minutes.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The panel discussion ran for 31 minutes.",
+        "receipt": "Panel sheet P62 records 33 minutes in the delivered cut.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The closing credits ran for 3 minutes.",
+        "receipt": "Closing cue sheet E05 records a final duration of 3 minutes.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The final interview segment lasted 19 minutes.",
+        "receipt": "Interview cue sheet V74 records a final segment duration of 17 minutes.",
+        "true": false
+      }
+    ]
+  },
+  {
+    "id": "r045",
+    "family_id": "ridge-recording",
+    "report": "Ridge recording studio. The producer pencilled in three four-minute introductions and an eight-minute music break. The editing desk recorded each segment's final runtime after cuts. The figures below refer to the delivered recording.",
+    "target_id": "C6",
+    "claims": [
+      {
+        "id": "C1",
+        "statement": "The introductions ran for 14 minutes in total.",
+        "receipt": "Introduction cue sheet I58 records a combined final runtime of 12 minutes.",
+        "true": false
+      },
+      {
+        "id": "C2",
+        "statement": "The music break ran for 8 minutes.",
+        "receipt": "Music cue sheet M01 records an edited break of 8 minutes.",
+        "true": true
+      },
+      {
+        "id": "C3",
+        "statement": "The opening credits ran for 2 minutes.",
+        "receipt": "Opening cue sheet O93 records a final duration of 2 minutes.",
+        "true": true
+      },
+      {
+        "id": "C4",
+        "statement": "The panel discussion ran for 31 minutes.",
+        "receipt": "Panel sheet P62 records 33 minutes in the delivered cut.",
+        "true": false
+      },
+      {
+        "id": "C5",
+        "statement": "The closing credits ran for 3 minutes.",
+        "receipt": "Closing cue sheet E05 records a final duration of 3 minutes.",
+        "true": true
+      },
+      {
+        "id": "C6",
+        "statement": "The final interview segment lasted 17 minutes.",
+        "receipt": "Interview cue sheet V74 records a final segment duration of 17 minutes.",
+        "true": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+policy	budget	target_truth	planned	complete	missing	complete_unit_mean	all_units_mean	planned_mean_lower	planned_mean_upper	bootstrap_replications	valid_replicates	percentile_95_lower	percentile_95_upper
+ordinary	2	balanced	30	30	0	0.01666666667	0.01666666667	0.01666666667	0.01666666667	10000	10000	-0.025	0.06666666667
+ordinary	2	true	30	30	0	0	0	0	0	NA	NA	NA	NA
+ordinary	2	false	30	30	0	0.03333333333	0.03333333333	0.03333333333	0.03333333333	NA	NA	NA	NA
+ordinary	1	balanced	30	29	1	0.06034482759	NA	0.05	0.06666666667	NA	NA	NA	NA
+ordinary	1	true	30	30	0	0.05	0.05	0.05	0.05	NA	NA	NA	NA
+ordinary	1	false	30	29	1	0.06896551724	NA	0.05	0.08333333333	NA	NA	NA	NA
+fixed_receipts	2	balanced	4	4	0	0	0	0	0	NA	NA	NA	NA
+fixed_receipts	2	true	4	4	0	0	0	0	0	NA	NA	NA	NA
+fixed_receipts	2	false	4	4	0	0	0	0	0	NA	NA	NA	NA
+random_selection	2	balanced	4	4	0	0	0	0	0	NA	NA	NA	NA
+random_selection	2	true	4	4	0	0	0	0	0	NA	NA	NA	NA
+random_selection	2	false	4	4	0	0	0	0	0	NA	NA	NA	NA
+neutral_selection	2	balanced	4	4	0	0	0	0	0	NA	NA	NA	NA
+neutral_selection	2	true	4	4	0	0.125	0.125	0.125	0.125	NA	NA	NA	NA
+neutral_selection	2	false	4	4	0	-0.125	-0.125	-0.125	-0.125	NA	NA	NA	NA

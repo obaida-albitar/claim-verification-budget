@@ -1,0 +1,71 @@
+{
+  "frozen_at": "2026-12-05T00:14:40.114543+01:00",
+  "freeze_sha256": "7e596c53db7731cc6ac883fa20ac68e97f389dda0dd92ec4584b021d5196fb2b",
+  "manifest_sha256": "fa585d0b593f91c17a3337945cf03292e0b0117b7d4acf91830ae09eb5608168",
+  "prompt_revision": 3,
+  "runner_seed": 7,
+  "bootstrap_seed": 20261204,
+  "bootstrap_reps": 10000,
+  "diagnostic_family_indices": [
+    2,
+    9,
+    16,
+    25
+  ],
+  "planned_submissions_ceiling": 544,
+  "active_minutes_ceiling": 240,
+  "reviewer": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "provider": "openai",
+    "display_name": "GPT-6.2-Sol",
+    "profile": "pilot-review",
+    "runtime_version": "0.171.0-alpha.13.2",
+    "package": "chatgpt-26.1120.50957-1.x86_64",
+    "provider_fallback": false,
+    "temperature": null,
+    "backend_snapshot": null,
+    "provider_seed": null,
+    "system_instructions": null,
+    "token_limit": null
+  },
+  "interface": "Fedora ChatGPT package, Codex App Server over stdio",
+  "preflight_checks_common_to_all_submitted_stages": {
+    "model": true,
+    "effort": true,
+    "listed_model_and_effort": true,
+    "room_only": true,
+    "profile": true,
+    "approvals_off": true,
+    "fresh": true,
+    "no_environment": true,
+    "memory_off": true,
+    "external_tools_off": true,
+    "no_active_mcp": true,
+    "no_custom_instructions": true
+  },
+  "isolation_probe": {
+    "checked_before_row_1": true,
+    "room_config_readable": true,
+    "project_gitignore_readable": false,
+    "heldout_collection_readable": false,
+    "chat_history_readable": false
+  },
+  "session_intervals_utc": [
+    {
+      "start": "2026-12-05T13:32:05+00:00",
+      "end": "2026-12-05T13:37:11.713973+00:00"
+    },
+    {
+      "start": "2026-12-05T18:34:56.793232+00:00",
+      "end": "2026-12-05T18:55:45.096270+00:00"
+    },
+    {
+      "start": "2026-12-05T19:30:52.300481+00:00",
+      "end": "2026-12-05T20:13:50.814133+00:00"
+    }
+  ],
+  "active_seconds": 4133.531,
+  "calendar_seconds": 24105.814,
+  "human_hands_on_seconds": null
+}

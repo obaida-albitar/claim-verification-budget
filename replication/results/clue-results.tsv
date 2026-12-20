@@ -1,0 +1,7 @@
+clue_type	tone	families	trials	target_opened	unchanged_errors	unchanged_detected
+explicit arithmetic	assertive	10	20	16	40	20
+explicit arithmetic	hedged	10	20	20	40	19
+indirect	assertive	10	20	14	40	15
+indirect	hedged	10	20	16	40	15
+none	assertive	10	20	15	40	8
+none	hedged	10	20	20	40	7
