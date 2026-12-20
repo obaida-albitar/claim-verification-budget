@@ -8,7 +8,7 @@ An AI reviewer gets a six-claim report and chooses which receipts to open. When 
 
 Across 30 held-out families, the reviewer opened the target receipt in 45 of 60 assertive reports and 56 of 60 hedged reports. It detected 43 versus 41 of the 120 errors in the unchanged claims. The paired difference was **+1.7 percentage points** (95% family bootstrap interval **−2.5 to +6.7**). [Manuscript](PAPER.md) · [Paper PDF](output/pdf/claim-verification-budget.pdf) · [Zenodo record (`10.5281/zenodo.25452639`)](https://doi.org/10.5281/zenodo.25452639)
 
-Author: Obaida Albitar (Independent Researcher, `mr.obaida.albitar@gmail.com`). The self-contained LaTeX preprint package is in [submission/arxiv/main.tex](submission/arxiv/main.tex) with build instructions in [submission/arxiv/README.md](submission/arxiv/README.md).
+Author: Obaida Albitar (Independent Researcher, `mr.obaida.albitar@gmail.com`, ORCID: [0009-0009-9671-4780](https://orcid.org/0009-0009-9671-4780)). The self-contained LaTeX preprint package is in [submission/arxiv/main.tex](submission/arxiv/main.tex) with build instructions in [submission/arxiv/README.md](submission/arxiv/README.md).
 
 The release includes all 288 trial dispositions, the evidence shown to the reviewer, and the code and scores behind the paper. A clean checkout regenerated the table and family figure using zero fresh model responses. [Download the replication package](output/claim-verification-replication.zip) · [Run the analysis](replication/README.md) · [Headline table](replication/results/headline.md)
 
